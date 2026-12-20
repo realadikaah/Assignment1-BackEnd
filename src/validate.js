@@ -1,3 +1,4 @@
+
 const fields = ["title", "city", "date", "capacity"];
 
 function isValidDate(value) {
@@ -11,6 +12,10 @@ function isValidDate(value) {
 
 function validateEvent(data, requireAll) {
     const errors = [];
+
+    if (data === null || typeof data !== "object" || Array.isArray(data)) {
+        return ["Request body must be a JSON object"];
+    }
 
     for (const field of fields) {
         if (!Object.prototype.hasOwnProperty.call(data, field)) {
