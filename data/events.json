@@ -1,0 +1,56 @@
+[
+    {
+        "id": "event-001",
+        "title": "Web Development Workshop",
+        "city": "Astana",
+        "date": "2027-02-15",
+        "capacity": 40,
+        "createdAt": "2026-12-20T09:00:00.000Z",
+        "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+        "id": "event-002",
+        "title": "Startup Meetup",
+        "city": "Almaty",
+        "date": "2027-03-10",
+        "capacity": 80,
+        "createdAt": "2026-12-20T09:00:00.000Z",
+        "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+        "id": "event-003",
+        "title": "IT Career Day",
+        "city": "Astana",
+        "date": "2027-04-05",
+        "capacity": 120,
+        "createdAt": "2026-12-20T09:00:00.000Z",
+        "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+        "id": "event-004",
+        "title": "Design Conference",
+        "city": "Shymkent",
+        "date": "2027-05-18",
+        "capacity": 60,
+        "createdAt": "2026-12-20T09:00:00.000Z",
+        "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+        "id": "event-005",
+        "title": "Python Beginners Meetup",
+        "city": "Karaganda",
+        "date": "2027-06-22",
+        "capacity": 35,
+        "createdAt": "2026-12-20T09:00:00.000Z",
+        "updatedAt": "2026-12-20T09:00:00.000Z"
+    },
+    {
+        "id": "192b2b6b-0cf8-408f-a325-88942a92e0d3",
+        "title": "Test Event",
+        "city": "Astana",
+        "date": "2027-07-01",
+        "capacity": 25,
+        "createdAt": "2026-12-20T09:47:42.842Z",
+        "updatedAt": "2026-12-20T09:47:42.842Z"
+    }
+]

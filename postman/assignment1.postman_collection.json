@@ -1,0 +1,309 @@
+{
+    "info": {
+        "name": "Assignment 1 - Events API",
+        "_postman_id": "e2a7f91d-2a15-4a61-9c8b-5f6a2b1c9d30",
+        "description": "Requests for the Events REST API assignment.",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "variable": [
+        {
+            "key": "baseUrl",
+            "value": "http://localhost:3000"
+        }
+    ],
+    "item": [
+        {
+            "name": "1. Get API information",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                    "raw": "{{baseUrl}}/",
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "path": [],
+                    "query": []
+                }
+            }
+        },
+        {
+            "name": "2. Get all events",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                    "raw": "{{baseUrl}}/api/events",
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "path": [
+                        "api",
+                        "events"
+                    ],
+                    "query": []
+                }
+            }
+        },
+        {
+            "name": "3. Get event by ID",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                    "raw": "{{baseUrl}}/api/events/event-001",
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "path": [
+                        "api",
+                        "events",
+                        "event-001"
+                    ],
+                    "query": []
+                }
+            }
+        },
+        {
+            "name": "4. Create event",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "url": {
+                    "raw": "{{baseUrl}}/api/events",
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "path": [
+                        "api",
+                        "events"
+                    ],
+                    "query": []
+                },
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\"title\":\"Postman Event\",\"city\":\"Astana\",\"date\":\"2027-07-15\",\"capacity\":45}",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "name": "5. Replace event",
+            "request": {
+                "method": "PUT",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "url": {
+                    "raw": "{{baseUrl}}/api/events/event-001",
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "path": [
+                        "api",
+                        "events",
+                        "event-001"
+                    ],
+                    "query": []
+                },
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\"title\":\"Updated Workshop\",\"city\":\"Astana\",\"date\":\"2027-08-20\",\"capacity\":75}",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "name": "6. Update event fields",
+            "request": {
+                "method": "PATCH",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "url": {
+                    "raw": "{{baseUrl}}/api/events/event-001",
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "path": [
+                        "api",
+                        "events",
+                        "event-001"
+                    ],
+                    "query": []
+                },
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\"capacity\":90}",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "name": "7. Delete event",
+            "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                    "raw": "{{baseUrl}}/api/events/event-001",
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "path": [
+                        "api",
+                        "events",
+                        "event-001"
+                    ],
+                    "query": []
+                }
+            }
+        },
+        {
+            "name": "8. Filter events by city",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                    "raw": "{{baseUrl}}/api/events?city=Astana",
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "path": [
+                        "api",
+                        "events"
+                    ],
+                    "query": [
+                        {
+                            "key": "city",
+                            "value": "Astana"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Error - Invalid JSON",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "url": {
+                    "raw": "{{baseUrl}}/api/events",
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "path": [
+                        "api",
+                        "events"
+                    ],
+                    "query": []
+                },
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\"title\":",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "name": "Error - Validation failed",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "url": {
+                    "raw": "{{baseUrl}}/api/events",
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "path": [
+                        "api",
+                        "events"
+                    ],
+                    "query": []
+                },
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\"title\":\"\",\"city\":\"Astana\",\"date\":\"2027-02-30\",\"capacity\":0}",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "name": "Error - Event not found",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                    "raw": "{{baseUrl}}/api/events/not-existing-id",
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "path": [
+                        "api",
+                        "events",
+                        "not-existing-id"
+                    ],
+                    "query": []
+                }
+            }
+        },
+        {
+            "name": "Error - Unsupported method",
+            "request": {
+                "method": "OPTIONS",
+                "header": [],
+                "url": {
+                    "raw": "{{baseUrl}}/api/events",
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "path": [
+                        "api",
+                        "events"
+                    ],
+                    "query": []
+                }
+            }
+        }
+    ]
+}
