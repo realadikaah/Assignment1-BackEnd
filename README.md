@@ -46,6 +46,35 @@ The server uses port 3000 by default. Set the `PORT` environment variable to use
 | PATCH | `/api/events/:id` | Update selected event fields |
 | DELETE | `/api/events/:id` | Delete an event |
 
+
+## Example responses
+
+Successful event creation (201 Created):
+
+```json
+{
+  "id": "generated-uuid",
+  "title": "Tech Meetup",
+  "city": "Astana",
+  "date": "2027-07-10",
+  "capacity": 50,
+  "createdAt": "2026-12-20T10:00:00.000Z",
+  "updatedAt": "2026-12-20T10:00:00.000Z"
+}
+```
+
+Common HTTP status codes:
+
+| Status | Description |
+|---|---|
+| 200 | Request completed successfully |
+| 201 | Event created successfully |
+| 400 | Invalid request data |
+| 404 | Event or route not found |
+| 405 | HTTP method not allowed |
+| 500 | Internal server error |
+
+
 ## Curl examples
 
 Get API information:
