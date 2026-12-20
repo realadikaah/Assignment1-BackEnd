@@ -1,3 +1,4 @@
+
 const handlers = require("./handlers");
 const { sendError } = require("./utils");
 
@@ -36,7 +37,14 @@ async function router(req, res, url) {
     const match = pathname.match(/^\/api\/events\/([^/]+)$/);
 
     if (match) {
-        const id = decodeURIComponent(match[1]);
+        let id;
+
+        try {
+            id = decodeURIComponent(match[1]);
+        } catch {
+            sendError(res, 400, "Invalid event ID");
+            return;
+        }
 
         if (method === "GET") {
             await handlers.getOne(req, res, id);
